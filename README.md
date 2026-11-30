@@ -18,7 +18,7 @@ Source code is private. For access, message me on LinkedIn.
 
 ## Vaak
 
-Speech-to-English meeting notes for English, Hindi, Tamil, and mixed speech.
+Speech-to-English meeting notes from Polarify Consulting Inc. for English, Hindi, Tamil, and mixed speech.
 
 - Web: [waxen-arbor-9wgb.here.now](https://waxen-arbor-9wgb.here.now/)
 - Google Play: [Vaak](https://play.google.com/store/apps/details?id=io.voxarc.vaak)
